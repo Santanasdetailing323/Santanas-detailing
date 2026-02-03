@@ -1,0 +1,117 @@
+index.html<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Santana’s Detailing</title>
+  <style>
+    :root{--bg:#0a0a0a;--panel:#121212;--muted:#9ca3af;--gold:#f59e0b;--white:#fff}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Inter,Arial;background:var(--bg);color:var(--white)}
+    a{color:inherit;text-decoration:none}
+    .nav{position:sticky;top:0;background:rgba(10,10,10,.8);backdrop-filter:blur(8px);border-bottom:1px solid #222;z-index:10}
+    .wrap{max-width:1100px;margin:0 auto;padding:16px}
+    .nav .wrap{display:flex;align-items:center;justify-content:space-between}
+    .btn{background:var(--gold);color:#000;padding:12px 16px;border-radius:14px;font-weight:700;display:inline-block}
+    .btn.outline{background:transparent;color:var(--gold);border:1px solid var(--gold)}
+    .hero{padding:80px 16px 40px}
+    .hero h1{font-size:42px;margin:0 0 8px}
+    .hero p{color:var(--muted);max-width:520px}
+    .grid{display:grid;gap:20px}
+    @media(min-width:900px){.grid-2{grid-template-columns:1.2fr .8fr}}
+    .card{background:var(--panel);border:1px solid #222;border-radius:18px;padding:18px}
+    .section{padding:56px 16px;border-top:1px solid #222}
+    .section h2{margin:0 0 6px}
+    .muted{color:var(--muted)}
+    .ba{position:relative;height:220px;border-radius:18px;overflow:hidden;border:1px solid #222;background:#1f2937}
+    .ba span{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#cbd5f5}
+    .services .card h3{margin:0 0 8px}
+    .price{color:var(--gold);font-weight:800}
+    .footer{background:#0f0f0f}
+    .sticky{position:fixed;left:16px;right:16px;bottom:16px}
+  </style>
+</head>
+<body>
+  <div class="nav">
+    <div class="wrap">
+      <strong>Santana’s Detailing</strong>
+      <a class="btn" href="https://calendly.com/dsantanacardetailing">Book Now</a>
+    </div>
+  </div>
+
+  <section class="hero">
+    <div class="wrap" style="margin-bottom:20px">
+      <div class="card" style="border-color:#f59e0b;background:linear-gradient(135deg,#1a1a1a,#0f0f0f)">
+        <strong style="color:#f59e0b">Public Safety Discount</strong>
+        <p class="muted" style="margin:6px 0 0">We proudly offer <strong style="color:#fff">15% OFF</strong> to all public safety professionals — military, law enforcement, and firefighters. Thank you for your service.</p>
+        <p class="muted" style="margin:8px 0 0;font-size:14px">*Valid ID required at time of service.</p>
+      </div>
+    </div>
+    <div class="wrap grid grid-2">
+      <div>
+        <h1>Santana’s Detailing</h1>
+        <div class="muted">Luxury Care • Local Trust</div>
+        <p>Premium car detailing for daily drivers and luxury vehicles — mobile service with showroom-level results.</p>
+        <div style="display:flex;gap:12px;margin-top:16px">
+          <a class="btn" href="https://calendly.com/dsantanacardetailing">Book Now</a>
+          <a class="btn outline" href="#services">View Services</a>
+        </div>
+      </div>
+      <div class="card">Hero Image Placeholder</div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <h2>Exterior Transformation</h2>
+      <p class="muted">Before / After preview</p>
+      <div class="ba"><span>Exterior Before / After Slider</span></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <h2>Interior Transformation</h2>
+      <p class="muted">Before / After preview</p>
+      <div class="ba"><span>Interior Before / After Slider</span></div>
+    </div>
+  </section>
+
+  <section id="services" class="section services">
+    <div class="wrap grid">
+      <h2>Services & Pricing</h2>
+      <div class="grid grid-2">
+        <div class="card"><h3>Standard Detail <span style="font-size:12px;color:#f59e0b">• Public Safety -15%</span></h3><p class="muted">Exterior hand wash, wheels, ceramic seal (3 months), interior vacuum & wipe-down.</p><div class="price">Cars/SUVs $100 • Large SUVs/Trucks $140</div></div>
+        <div class="card"><h3>Clay & Seal <span style="font-size:12px;color:#f59e0b">• Public Safety -15%</span></h3><p class="muted">Iron removal, clay bar, polish restore, 6-month sealant.</p><div class="price">$180–$200</div></div>
+        <div class="card"><h3>Mini Interior Detail <span style="font-size:12px;color:#f59e0b">• Public Safety -15%</span></h3><p class="muted">Steam clean, blowout, sanitize plastics, condition leather.</p><div class="price">$180–$200</div></div>
+        <div class="card"><h3>Paint Enhancement <span style="font-size:12px;color:#f59e0b">• Public Safety -15%</span></h3><p class="muted">Polish restore, glass depth, 6-month ceramic spray.</p><div class="price">Cars $350 • SUVs/Trucks $450</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <h2>Google Reviews</h2>
+      <p class="muted">Live reviews embed will appear here</p>
+      <div class="card" style="height:260px"></div>
+    </div>
+  </section>
+
+  <section class="section footer">
+    <div class="wrap grid grid-2">
+      <div>
+        <h3>Santana’s Detailing</h3>
+        <p class="muted">Professional car detailing • YOUR CITY & surrounding areas</p>
+      </div>
+      <div>
+        <h4>Service Areas</h4>
+        <p class="muted">YOUR CITY • Surrounding Areas</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="sticky">
+    <a class="btn" href="https://calendly.com/dsantanacardetailing" style="display:block;text-align:center">Book Now</a>
+  </div>
+</body>
+</html>
